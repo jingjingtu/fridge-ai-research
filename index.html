@@ -28,14 +28,14 @@ footer{padding:40px 6vw;color:var(--muted);font-size:13px}
 <p>调研日期 2026-12-12。范围：主流 AI 冰箱的食材识别能力、已有的冰箱联动 App、X 与小红书舆情、市场规模，以及与我们 App 实时同步的可行性。</p></header>
 <nav><a href="#s0">结论</a><a href="#s1">AI 冰箱</a><a href="#s2">能否同步</a><a href="#s3">竞品 App</a><a href="#s4">X 舆情</a><a href="#s5">小红书</a><a href="#s6">市场</a><a href="#s7">我们的机会</a><a href="#s8">数据边界</a></nav>
 
-<section id="s0"><h2>一、核心结论</h2><p class="sub">先看这 6 句</p>
+<section id="s0"><h2>一、核心结论</h2><p class="sub">先看这几句</p>
 <div class="hl"><ol>
 <li><b>冰箱能“看到”，但有限。</b>三星、海尔、海信等高端机型靠内置摄像头，在开关门时拍照，再用视觉 AI 识别；门架、抽屉、冷冻室和被遮挡的食物是公认盲区。</li>
 <li><b>厂商宣传的准确率是实验室数据。</b>海尔称 200–300+ 种食材、98–99%；三星称加入 Gemini 后可识别 2000+ 种。独立实测数据几乎没有，第三方称堆叠或包装下约 60–80%（未核实）。</li>
 <li><b>最关键：主流厂商的开放 API 不给食材库存。</b>SmartThings、LG ThinQ Connect 只开放温度、门状态、模式等设备数据（待在官方文档核实）。“直接读取冰箱识别结果并实时同步”大概率走不通，需要商务合作。</li>
 <li><b>更现实的路线：</b>用冰箱的开门事件做触发，再由我们自己做识别（手机拍照或外接摄像头），条码、小票、语音做兜底。</li>
 <li><b>现有 App 的共同死穴是录入成本。</b>“录半天，比做饭还累，坚持三天就删了”，销账比入库更麻烦，库存与真实冰箱脱节后用户就不再信任。</li>
-<li><b>硬件厂商的软件容易被放弃</b>（Yummly 2024 年底下线），独立的跨品牌 App 有空间；智能冰箱渗透率低，不依赖硬件的大众市场才是主体。</li></ol></div></section>
+<li><b>小红书 117 篇笔记里几乎没有普通用户评测 AI 冰箱识别，同类 App 全是个人 / 比赛项目，没有头部。</b>评论里最集中的声音：刚需，但手动录入太累，愿意为“无感入库”付费。</li><li><b>硬件厂商的软件容易被放弃</b>（Yummly 2024 年底下线），独立的跨品牌 App 有空间；智能冰箱渗透率低，不依赖硬件的大众市场才是主体。</li></ol></div></section>
 
 <section id="s1"><h2>二、主流 AI 冰箱：怎么看、看多准</h2><p class="sub">⚠️ 表示来源较弱或未核实，正式引用前请复核</p>
 <div class="tbl"><table><tr><th>品牌</th><th>摄像头</th><th>识别方式</th><th>规模与准确率（宣称）</th><th>已知局限</th></tr>
@@ -80,28 +80,49 @@ footer{padding:40px 6vw;color:var(--muted);font-size:13px}
 <blockquote>“买完菜回来要录半天，比做饭还累，坚持了三天就删了。”（国内文章转述，非逐字）</blockquote>
 <ul><li>散装蔬菜、肉蛋没有条码，条码也不含保质期；</li><li>销账比入库更麻烦，库存与真实冰箱脱节；</li><li>功能堆砌（卡路里、社区、商城）把轻工具变重；</li><li>明确的需求：家人共享、微信服务通知、拍小票识别、常用食材一键入库。</li></ul></section>
 
-<section id="s4"><h2>五、X 平台舆情</h2><p class="sub">登录态搜索被拦，以下为公开原帖补样：37 条独立帖、25 个账号，其中 19 条在近一年内</p>
+<section id="s4"><h2>五、X 平台舆情</h2><p class="sub">X 已登录，10 组关键词 × Top / Latest 全部取回；样本不等于全站总量</p>
 <div class="grid">
-<div class="card"><b class="n">37</b>独立原帖（样本，不是全站总量）</div>
-<div class="card"><b class="n">3,352</b>最高互动：Polymarket 的三星 Gemini 识别 2000+ 食物快讯（2,596 赞，284 回复，117 万浏览）</div>
-<div class="card"><b class="n">15 / 4 / 18</b>情绪 正 / 负 / 中（发帖者对所议功能的态度，非消费者满意度）</div></div>
-<h3>被提及最多的名称（独立原帖数 / 37）</h3>
-<div class="bar"><span class="l">Samsung Food</span><i style="width:200px"></i>10</div>
-<div class="bar"><span class="l">Gemini</span><i style="width:120px"></i>6</div>
-<div class="bar"><span class="l">AI Vision（功能名）</span><i style="width:100px"></i>5</div>
-<div class="bar"><span class="l">Frigo</span><i style="width:40px"></i>2</div>
-<div class="bar"><span class="l">HaiSmart / SmartThings</span><i style="width:20px"></i>各 1</div>
-<h3>用户怎么说</h3>
-<div class="tbl"><table><tr><th>议题</th><th>正面</th><th>负面 / 保留</th></tr>
-<tr><td>识别</td><td>能拍照出菜谱、减少浪费（KatieMiller 帖 653 赞）</td><td>没有找到“把 A 认成 B”的具体实测案例；2000+ 是类别覆盖，不是准确率</td></tr>
-<tr><td>隐私</td><td>可关闭广告；本地方案受欢迎</td><td>“It's gonna be used for advertising, isn't it?”（158 赞）；“Wi-Fi enabled really means WiSpy”</td></tr>
-<tr><td>价格</td><td>免费 App 受欢迎</td><td>高价硬件还要看广告；“Just keep my food cold.”（383 赞，该帖最高赞回复）</td></tr></table></div>
-<blockquote>Just keep my food cold. — @PlanetOfMemes（383 赞）<br>“I cant let you eat that, dave” — @LowLevelTweets（185 赞）</blockquote>
-<p>解读：大众对“冰箱 AI”的第一反应是<b>戏谑 + 隐私担忧</b>，认可的是“拍照 → 菜谱 / 清单”这类省事场景。</p></section>
+<div class="card"><b class="n">120</b>入选唯一帖子（搜索返回 290 个不同 ID，其中 227 条在近一年内）</div>
+<div class="card"><b class="n">40</b>条评论原文（5 个讨论串，各 8 条）</div>
+<div class="card"><b class="n">约 74</b>近一年相关帖估算（观测下限 66，敏感性范围 58–101）；只代表“可被检索发现的讨论”，不是全站年发帖量</div>
+<div class="card"><b class="n">69 / 25 / 22 / 4</b>情绪 正 / 中 / 负 / 混合（含品牌宣传与愿望，不是消费者满意度）</div></div>
+<h3>App 与平台提及（分母 120 条帖子）</h3>
+<div class="bar"><span class="l">LG ThinQ</span><i style="width:180px"></i>9</div>
+<div class="bar"><span class="l">Gemini</span><i style="width:180px"></i>9</div>
+<div class="bar"><span class="l">Instacart</span><i style="width:60px"></i>3</div>
+<div class="bar"><span class="l">HaiSmart / Home Assistant</span><i style="width:40px"></i>各 2</div>
+<div class="bar"><span class="l">Samsung Food Plus、SuperCook、Pantry Check、Out of Milk、SlipFresh、iPantry、Pantryify 等</span><i style="width:20px"></i>各 1</div>
+<h3>关键发现</h3>
+<div class="tbl"><table><tr><th>议题</th><th>证据</th></tr>
+<tr><td>识别范围 ≠ 准确率</td><td>三星早期称最多 33 类生鲜，后来新闻称 2000+ 种；两者定义不同，不能相除成“准确率提升”。三星澳洲提示结果“可能不完整或有误”。</td></tr>
+<tr><td>具体错例</td><td>原型把番茄认成苹果；某 AI 把梨认成苹果、凭空加了香蕉和面包。两例都不能归到某款量产冰箱，也没有统一测试集可算错误率。</td></tr>
+<tr><td>用户真正关心</td><td>不只是“认出什么”，还有“放了多久、还能不能吃”（评论直接追问）。合租者每周都在扔变质食品，才去找 10 分钟食谱。有人试遍实时库存工具后，认为开门看一眼更省事。</td></tr>
+<tr><td>隐私</td><td>镜头、饮食画像、广告是三种不同疑虑。有人形容开门时“镜头也在看自己”，也有人担心按单品库存投广告。没有证据显示相机图像已被用于定向广告。</td></tr>
+<tr><td>价格</td><td>最强烈的反感：付了硬件溢价（近 2000 美元）还要看广告。相对正向的是自愿选择、按需广告。</td></tr>
+<tr><td>替代路径</td><td>小票入库、语音输入、手动 / 联动购物清单、直接拍照问通用助手。</td></tr></table></div>
+<blockquote>“Just keep my food cold.”（383 赞，三星 Gemini 识别新闻下的最高赞回复）<br>“It's gonna be used for advertising, isn't it?”（158 赞）</blockquote></section>
 
-<section id="s5"><h2>六、小红书舆情</h2><p class="sub">状态：未取得数据</p>
-<div class="warn"><b>采集受阻：</b>Aside 浏览器里的小红书网页版未登录，14 个关键词的搜索页全部显示“登录后查看搜索结果”。没有编造或估算任何数据。登录后可重跑：笔记互动量、评论区原文、情绪、App 被提及频次。</div>
-<p>已定好的 14 个关键词：AI冰箱 食材识别 / 三星 AI Vision Inside / 海尔·美的·海信·小米 食材管理 / 冰箱管家 / 食材保质期管理 app / 临期食材 记录 app / 智能冰箱 值得买吗 / 食材识别 不准 / 拍照识别食材 等。</p></section>
+<section id="s5"><h2>六、小红书舆情</h2><p class="sub">登录后采集成功：14 个关键词 × 前 10 篇 = 140 个结果位，去重 117 篇笔记，另读取 446 条一级评论</p>
+<div class="grid">
+<div class="card"><b class="n">117</b>篇不同笔记</div>
+<div class="card"><b class="n">81–116</b>各词页面提示“AI 总结 xx 篇笔记”（这是 AI 摘要取材数，<b>不是搜索结果总量</b>，平台未显示总量）</div>
+<div class="card"><b class="n">1520 / 350 / 319 / 185 / 167</b>评论最多的 5 篇；其中 3 篇与冰箱管理无关（临期抢购 vlog、透明泡面）</div></div>
+<div class="warn"><b>最重要的发现：</b>小红书上几乎没有普通用户对“三星 / 海尔 AI 冰箱识别准不准”的实测评价。能搜到的主要是：①开发者和比赛团队自己做的小程序、App、墨水屏、硬件原型；②LG ThinQ 的控温、调灯等设备控制（8 篇，不是食材识别）；③品牌宣传。这本身是一个信号：<b>消费者对冰箱 AI 识别的真实口碑样本很少，市场还没被教育</b>，也说明我们很难靠现有帖子给出识别准确率。</div>
+<h3>库存管理两篇帖子的 20 条评论（正 5 / 负 5 / 混合 3 / 中性 7）</h3>
+<blockquote>“每天得做出库和入库记录了，本来取和放东西 1 分钟的事情，现在需要 5 分钟了。”（259 赞，旧 Kindle 做冰箱管家帖下最高赞评论）</blockquote>
+<blockquote>“如果入库操作足够简洁（扫码枪、和购物 APP 打通我觉得都很好）我想我会考虑付费。目前的家庭库存管理应用还是太繁琐了，虽然是刚需，但很难坚持。如果能做到<b>无感入库</b>（最好能包括保质期等参数）就很无敌了…”</blockquote>
+<blockquote>“买一个 camera 对着冰箱里自动记录库存，我也干过，做的时候是开心的，做完了是没什么卵用的…其实打开冰箱一眼就能看到的事儿。”</blockquote>
+<blockquote>“加个功能根据库存推荐菜谱，可比单纯记录库存有意义多了。”</blockquote>
+<p>解读：<b>需求是真实的（刚需），但手动录入的负担决定生死</b>；愿意为“无感入库”付费；单纯记账价值有限，“按库存推荐菜”才有感。这与我们提案的“极简录入 + 临期配菜”一致。</p>
+<h3>小红书上被提到的食材管理工具（独立 App / 小程序）</h3>
+<div class="tbl"><table><tr><th>名称</th><th>形态</th><th>笔记篇数</th><th>备注</th></tr>
+<tr><td>拾鲜</td><td>App</td><td>3</td><td>拍小票、朴朴截图入库、优先消耗临期；3 篇同一作者</td></tr>
+<tr><td>食尽</td><td>App</td><td>2</td><td>公测与上架，同一作者</td></tr>
+<tr><td>冰箱小雷达</td><td>小程序</td><td>1</td><td>分区记录、到期日历</td></tr>
+<tr><td>家里有料</td><td>小程序</td><td>1（评论推荐 2 次）</td><td>AI 管食材、推荐菜单</td></tr>
+<tr><td>Mealu（米鲁）、云小厨、时光冰箱、Nombook、我的冰箱、家味等</td><td>App</td><td>各 1</td><td>多为识图 / 拍小票 / 临期；评论区部分为作者引导，不算独立好评</td></tr></table></div>
+<p>品牌配套应用：海尔智家 4 篇、LG ThinQ 8 篇（多为设备控制）、美的美居 2 篇、米家 1 篇、SmartThings 1 篇。<b>频次不代表下载量或口碑。</b></p>
+<p>观察：小红书上的同类 App 绝大多数是个人开发者 / 比赛项目，互动量很低（多数赞藏评 &lt; 50），赛道<b>没有出现明显头部</b>。可参考的 17 个工具里，拍小票入库是最常见的“减负”手段。</p></section>
 
 <section id="s6"><h2>七、市场情况</h2><p class="sub">各机构口径不同，仅作量级参考</p>
 <div class="grid">
@@ -122,8 +143,8 @@ footer{padding:40px 6vw;color:var(--muted);font-size:13px}
 <div class="card"><b>5. 商业模式</b>生鲜佣金、品牌联盟、临期特价、厂商 SaaS 授权、家庭订阅（约 \$3/月量级）。</div>
 <div class="card"><b>6. 隐私卖点</b>X 舆情显示隐私担忧明显：本地处理、明确说明数据用途。</div></div>
 <h3>建议的下一步</h3>
-<ol><li>登录小红书后重跑，补足国内口碑和评论数（最缺的一块）；</li><li>去 SmartThings、ThinQ、Home Connect、海尔 U+、米家开发者文档核实“能否取库存 / 图片”；</li><li>在微信搜一搜、七麦、点点数据补国内小程序下载量；</li><li>找 1–2 台真机（三星或海尔）实测识别率，做自己的数据。</li></ol></section>
+<ol><li>补国内口碑里最缺的一块：真实用户对三星 / 海尔识别体验的评价（可定向访谈或发问卷）；</li><li>去 SmartThings、ThinQ、Home Connect、海尔 U+、米家开发者文档核实“能否取库存 / 图片”；</li><li>在微信搜一搜、七麦、点点数据补国内小程序下载量；</li><li>找 1–2 台真机（三星或海尔）实测识别率，做自己的数据。</li></ol></section>
 
 <section id="s8"><h2>九、数据边界（请务必看）</h2>
-<ul><li><b>X：</b>搜索页需登录，被拦；数据来自公开原帖页补样，不能代表全站声量或评论总数，年发帖量级无法估算。</li><li><b>小红书：</b>无数据。</li><li><b>网络检索：</b>搜索工具只给域名级来源，评分 / 下载量多为粗略区间；标 ⚠️ 的均需复核。</li><li>原始记录见项目 research 文件夹：xhs_raw.md、x_raw.md、fridges.md、apps_market.md。</li></ul></section>
+<ul><li><b>X：</b>搜索按相关性取首批，不是全站；年发帖量为估算（Chapman 重叠法），不是计数；情绪含品牌宣传与愿望；部分搜索触发 429 限流，后两个讨论串改从原帖对话区读取。</li><li><b>小红书：</b>平台不显示搜索结果总数；评论取默认排序首批 10 条一级评论，倾向为人工估计，样本小，不能推算购买意愿、识别率或市场规模。</li><li><b>网络检索：</b>搜索工具只给域名级来源，评分 / 下载量为粗略区间；标 ⚠️ 的均需复核。</li><li>原始记录在项目 research 文件夹：xhs_raw2.md、x_raw2.md、fridges.md、apps_market.md。</li></ul></section>
 <footer>箱当新鲜 · 垂直方向调研 · 2026-12-12</footer></body></html>
